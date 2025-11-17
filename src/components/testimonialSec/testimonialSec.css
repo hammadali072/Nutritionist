@@ -1,0 +1,13 @@
+.swiper-pagination-custom .swiper-pagination-bullet{
+    width: 8px;
+    height: 8px;
+    background-color: #356554;
+    margin: 0 2px;
+}
+.swiper-pagination-custom{
+    width: auto !important;
+}
+.testimonial-swiper .swiper-button-prev,
+.testimonial-swiper .swiper-button-next{
+    display: none;
+}
